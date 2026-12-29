@@ -21,12 +21,12 @@
 
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="28" /> Tentang Saya
 
-<img align="right" width="46%" src="https://github-readme-stats.vercel.app/api?username=AzisToriq&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=A855F7&text_color=E2E8F0&ring_color=00F5D4" alt="AzisToriq GitHub Stats" />
+<img align="right" width="48%" src="https://streak-stats.demolab.com?user=AzisToriq&hide_border=true&background=0D1117&ring=A855F7&fire=00F5D4&currStreakLabel=00F5D4&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub Streak" />
 
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="20" /> Mahasiswa **Informatika** dengan fokus di **Pengembangan Perangkat Lunak**, **Desain UI/UX**, dan **Analisis Data**.
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="20" /> Spesialisasi *backend* menggunakan **Laravel (PHP)** dengan pendekatan **analitis** dan eksekusi **kreatif** untuk solusi yang *user-centric*.
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="20" /> Saat ini mendalami **Web3, Blockchain & Smart Contracts** untuk mengeksplorasi arsitektur aplikasi masa depan.
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Fire.png" width="20" /> Terbuka untuk peluang **Magang (Internship)**, **Freelance**, dan **Kolaborasi Proyek**.
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="20" /> Mahasiswa **Informatika** yang berfokus pada **Pengembangan Perangkat Lunak**, **Desain UI/UX**, dan **Analisis Data**.
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="20" /> Spesialisasi *backend* menggunakan **Laravel (PHP)** dengan pendekatan **analitis** & eksekusi **kreatif** untuk solusi *user-centric*.
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="20" /> Saat ini mendalami **Web3, Blockchain & Smart Contracts** untuk mengeksplorasi teknologi masa depan.
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Fire.png" width="20" /> Terbuka untuk **Magang (Internship)**, **Freelance**, dan **Kolaborasi Proyek**.
 
 <br clear="both"/>
 
@@ -73,19 +73,15 @@
 
 ---
 
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="26" /> GitHub Neon Analytics
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="26" /> GitHub Neon Activity
 
 <p align="center">
-  <img height="175" src="https://streak-stats.demolab.com?user=AzisToriq&hide_border=true&background=0D1117&ring=A855F7&fire=00F5D4&currStreakLabel=00F5D4&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub Streak" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AzisToriq&layout=compact&hide_border=true&bg_color=0D1117&title_color=00F5D4&text_color=E2E8F0" alt="Top Languages" />
+  <img src="https://img.shields.io/github/followers/AzisToriq?label=Followers&style=for-the-badge&color=A855F7&labelColor=0D1117&logo=github&logoColor=00F5D4" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/stars/AzisToriq?affiliations=OWNER&style=for-the-badge&color=00F5D4&labelColor=0D1117&logo=github&logoColor=A855F7" alt="GitHub Stars" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AzisToriq&bg_color=0D1117&color=00F5D4&line=A855F7&point=EC4899&area=true&area_color=A855F7&hide_border=true" width="96%" alt="Activity Graph" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=AzisToriq&theme=radical&no-frame=true&margin-w=10&row=1&column=6" width="96%" alt="GitHub Trophies" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AzisToriq&bg_color=0D1117&color=00F5D4&line=A855F7&point=EC4899&area=true&area_color=A855F7&hide_border=true" width="100%" alt="Activity Graph" />
 </p>
 
 ---
@@ -93,7 +89,7 @@
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" width="26" /> Mari Terhubung & Kolaborasi
 
 <p align="center">
-  <a href="https://toriqportofolio.vercel.app/" target="_blank">
+  <a href="https://portofoliotoriq.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-090D16?style=for-the-badge&logo=vercel&logoColor=00F5D4" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/azis-toriq-maulana-21b397282/" target="_blank">

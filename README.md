@@ -93,7 +93,7 @@
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" width="26" /> Mari Terhubung & Kolaborasi
 
 <p align="center">
-  <a href="https://portofoliotoriq.vercel.app/" target="_blank">
+  <a href="https://toriqportofolio.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-090D16?style=for-the-badge&logo=vercel&logoColor=00F5D4" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/azis-toriq-maulana-21b397282/" target="_blank">
